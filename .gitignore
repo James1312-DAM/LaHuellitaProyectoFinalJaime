@@ -1,0 +1,22 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+build/
+local.properties
+captures/
+.cxx/
+*.apk
+*.aab
+
+# Spring Boot / Maven / Gradle
+target/
+backend/build/
+*.log
+
+# Claves y configuración privada (NUNCA subir)
+.env
+google-services.json
+**/application-local.properties
+*.jks
+*.keystore
